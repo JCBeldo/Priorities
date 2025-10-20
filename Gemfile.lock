@@ -485,6 +485,7 @@ DEPENDENCIES
   jsonapi-serializer
   kamal
   launchy
+  omniauth
   omniauth-google-oauth2
   orderly
   pg (~> 1.1)
