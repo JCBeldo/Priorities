@@ -76,3 +76,4 @@ gem "figaro"
 gem 'faraday'
 gem "jsonapi-serializer"
 gem 'omniauth-google-oauth2'
+gem "omniauth"
